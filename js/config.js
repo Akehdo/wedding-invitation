@@ -6,7 +6,7 @@
  *   Пока адрес пустой, ответы сохраняются только в браузере гостя (режим разработки).
  */
 window.WEDDING_CONFIG = {
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbyCexhGctYzp03U2CSuol1qesD9o0LgH6TRXsSQRa0HKntXSbLcJodnt8y0Z_EqF3eaiQ/exec",
 
   // Начало сбора гостей. Казахстан: UTC+5.
   eventStart: "2027-01-07T16:00:00+05:00",
