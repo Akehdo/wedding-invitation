@@ -12,7 +12,7 @@ window.WEDDING_CONFIG = {
   eventStart: "2027-01-07T16:00:00+05:00",
   eventEnd: "2027-01-07T23:00:00+05:00",
 
-  eventTitle: "Свадьба Нермины и Алдияра",
+  eventTitle: "Свадьба Алдияра и Нермины",
   placeName: "Ресторан «Асату»",
   address: "ул. Сарыарка, 22",
 
