@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Нермина &amp; Алдияр — Свадебное приглашение</title>
+  <meta name="description" content="Приглашаем Вас на нашу свадьбу 7 января 2027 года. Ресторан «Асату»." />
+  <meta name="theme-color" content="#f3ece2" />
+
+  <meta property="og:title" content="Нермина &amp; Алдияр — Свадебное приглашение" />
+  <meta property="og:description" content="7 января 2027 года · Ресторан «Асату»" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://akehdo.github.io/wedding-invitation/" />
+  <meta property="og:image" content="https://akehdo.github.io/wedding-invitation/assets/bg.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Marck+Script&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/bg.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- Фон: размытая открытка на широких экранах + сама открытка -->
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="card" aria-hidden="true"></div>
+
+  <!-- ========== ИНТРО: жемчужное сердце рассыпается ========== -->
+  <div class="intro" id="intro" role="button" tabindex="0" aria-label="Открыть приглашение">
+    <canvas class="intro__canvas"></canvas>
+    <div class="intro__center">
+      <div class="intro__mono">Н <span>&amp;</span> А</div>
+      <div class="intro__date">07 · 01 · 2027</div>
+    </div>
+    <div class="intro__hint">Нажмите, чтобы открыть</div>
+  </div>
+
+  <!-- ========== КОНТЕНТ ========== -->
+  <main class="content">
+
+    <header class="hero">
+      <h1 class="names">
+        <span class="names__line reveal">Нермина</span>
+        <span class="names__amp reveal">&amp;</span>
+        <span class="names__line reveal">Алдияр</span>
+      </h1>
+      <p class="subtitle reveal">Свадебное приглашение</p>
+    </header>
+
+    <div class="ornament reveal" aria-hidden="true">
+      <svg viewBox="0 0 320 24"><use href="#orn"/></svg>
+    </div>
+
+    <section class="invite">
+      <p class="reveal">С большой радостью приглашаем Вас разделить с нами один из самых счастливых и важных дней нашей жизни — <em>день нашей свадьбы!</em></p>
+      <p class="reveal">Будем счастливы видеть Вас среди наших дорогих гостей и разделить этот особенный момент.</p>
+    </section>
+
+    <div class="ornament ornament--sm reveal" aria-hidden="true">
+      <svg viewBox="0 0 320 24"><use href="#orn"/></svg>
+    </div>
+
+    <!-- Обратный отсчёт -->
+    <section class="countdown reveal" aria-label="До свадьбы осталось">
+      <p class="countdown__label">До нашего торжества</p>
+      <div class="countdown__grid" id="countdown">
+        <div class="cd"><b data-cd="d">00</b><span data-cd-label="d">дней</span></div>
+        <div class="cd"><b data-cd="h">00</b><span data-cd-label="h">часов</span></div>
+        <div class="cd"><b data-cd="m">00</b><span data-cd-label="m">минут</span></div>
+        <div class="cd"><b data-cd="s">00</b><span data-cd-label="s">секунд</span></div>
+      </div>
+    </section>
+
+    <!-- Детали -->
+    <section class="details">
+      <div class="detail reveal">
+        <div class="detail__icon"><svg viewBox="0 0 48 48"><use href="#i-cal"/></svg></div>
+        <div class="detail__body">
+          <span class="detail__label">Дата:</span>
+          <span class="detail__value">7 января 2027 года</span>
+        </div>
+      </div>
+
+      <div class="detail reveal">
+        <div class="detail__icon"><svg viewBox="0 0 48 48"><use href="#i-clock"/></svg></div>
+        <div class="detail__body">
+          <span class="detail__label">Сбор гостей:</span>
+          <span class="detail__value">16:00</span>
+          <span class="detail__label">Начало банкета:</span>
+          <span class="detail__value">17:00</span>
+        </div>
+      </div>
+
+      <div class="detail reveal">
+        <div class="detail__icon"><svg viewBox="0 0 48 48"><use href="#i-pin"/></svg></div>
+        <div class="detail__body">
+          <span class="detail__label">Место проведения:</span>
+          <span class="detail__value">Ресторан «Асату»</span>
+          <span class="detail__text">Адрес: ул. Сарыарка, 22</span>
+        </div>
+      </div>
+
+      <div class="detail reveal">
+        <div class="detail__icon"><svg viewBox="0 0 48 48"><use href="#i-hanger"/></svg></div>
+        <div class="detail__body">
+          <span class="detail__label">Дресс-код:</span>
+          <span class="detail__value">Свободный.</span>
+          <span class="detail__text">Выбирайте наряд, в котором вам будет комфортно и красиво. Главное — ваше присутствие! <span class="heart" aria-hidden="true">♡</span></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions reveal">
+      <a class="btn btn--ghost" id="mapLink" href="#" target="_blank" rel="noopener">Построить маршрут</a>
+      <a class="btn btn--ghost" id="calLink" href="#" target="_blank" rel="noopener">Добавить в календарь</a>
+    </div>
+
+    <p class="closing reveal">С любовью и нетерпением<br />ждём встречи!</p>
+
+    <div class="ornament reveal" aria-hidden="true">
+      <svg viewBox="0 0 320 24"><use href="#orn"/></svg>
+    </div>
+
+    <!-- ========== АНКЕТА ========== -->
+    <section class="rsvp reveal" id="rsvp">
+      <h2 class="rsvp__title">Анкета гостя</h2>
+      <p class="rsvp__lead">Пожалуйста, подтвердите своё присутствие, выбрав один из вариантов:</p>
+
+      <form class="rsvp__form" id="rsvpForm" novalidate>
+        <fieldset class="choices">
+          <legend class="sr-only">Ваш ответ</legend>
+          <label class="choice">
+            <input type="radio" name="attendance" value="yes" required />
+            <span class="choice__pearl" aria-hidden="true"></span>
+            <span class="choice__text">С радостью буду!</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="attendance" value="no" />
+            <span class="choice__pearl" aria-hidden="true"></span>
+            <span class="choice__text">К сожалению, не смогу присутствовать.</span>
+          </label>
+        </fieldset>
+
+        <label class="field">
+          <span class="field__label">Ваше имя и фамилия</span>
+          <input type="text" name="name" autocomplete="name" maxlength="120" placeholder="Например: Айгерим Касымова" required />
+        </label>
+        <p class="rsvp__note">И не забудьте указать своё имя и фамилию, чтобы мы знали, от кого получили ответ.</p>
+
+        <p class="rsvp__error" id="rsvpError" role="alert" hidden></p>
+
+        <button class="btn btn--solid" type="submit">
+          <span class="btn__label">Отправить ответ</span>
+        </button>
+      </form>
+
+      <div class="rsvp__thanks" id="rsvpThanks" hidden>
+        <div class="rsvp__thanks-heart" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><use href="#i-heart"/></svg>
+        </div>
+        <p class="rsvp__thanks-title" id="thanksTitle">Спасибо!</p>
+        <p class="rsvp__thanks-text" id="thanksText"></p>
+        <button class="link-btn" type="button" id="rsvpAgain">Изменить ответ</button>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <span class="footer__names">Нермина &amp; Алдияр</span>
+      <span class="footer__date">07 · 01 · 2027</span>
+    </footer>
+  </main>
+
+  <!-- Кружевная рамка поверх текста: текст «уходит» под кружево при прокрутке -->
+  <div class="frame" aria-hidden="true"></div>
+
+  <!-- SVG-спрайт -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="orn" viewBox="0 0 320 24">
+        <path d="M4 12 H118" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M202 12 H316" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M118 12 c6 0 10 -5 15 -5 c4 0 5 4 2 5 c-3 1 -4 -2 -2 -3" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M202 12 c-6 0 -10 -5 -15 -5 c-4 0 -5 4 -2 5 c3 1 4 -2 2 -3" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M118 12 c6 0 10 5 15 5 c4 0 5 -4 2 -5" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M202 12 c-6 0 -10 5 -15 5 c-4 0 -5 -4 -2 -5" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M160 19 C150 12 146 8 148 5 C150 2 155 2 160 7 C165 2 170 2 172 5 C174 8 170 12 160 19 Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+        <circle cx="141" cy="12" r="1.6" fill="currentColor"/>
+        <circle cx="179" cy="12" r="1.6" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-cal" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="7" y="10" width="34" height="31" rx="4"/>
+          <path d="M7 18 H41"/><path d="M16 6 V13"/><path d="M32 6 V13"/>
+          <path d="M24 36 C19 32 17 30 17 27.5 C17 25.5 18.6 24 20.5 24 C22 24 23.2 24.8 24 26 C24.8 24.8 26 24 27.5 24 C29.4 24 31 25.5 31 27.5 C31 30 29 32 24 36 Z"/>
+        </g>
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="24" cy="24" r="17"/><path d="M24 13 V24 L31 29"/>
+        </g>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M24 44 C24 44 10 29 10 19 C10 11 16.3 5 24 5 C31.7 5 38 11 38 19 C38 29 24 44 24 44 Z"/>
+          <circle cx="24" cy="19" r="5"/>
+        </g>
+      </symbol>
+      <symbol id="i-hanger" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19.5 13 C19.5 10.5 21.5 8.5 24 8.5 C26.5 8.5 28.5 10.5 28.5 13 C28.5 16 24 16.5 24 20"/>
+          <path d="M24 20 L5 33 C4 34 4.5 36 6 36 H42 C43.5 36 44 34 43 33 Z"/>
+        </g>
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 48 48">
+        <path d="M24 41 C12 32 6 26 6 18.5 C6 13 10.3 9 15.5 9 C19 9 22 11 24 14 C26 11 29 9 32.5 9 C37.7 9 42 13 42 18.5 C42 26 36 32 24 41 Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <script src="js/config.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

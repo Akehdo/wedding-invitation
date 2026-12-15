@@ -1,0 +1,6 @@
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
+# референс-картинка с текстом, на сайте не используется
+assets/reference.webp
