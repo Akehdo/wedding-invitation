@@ -98,25 +98,13 @@
   tick();
   setInterval(tick, 1000);
 
-  /* ---------- Карта и календарь ---------- */
+  /* ---------- Маршрут ---------- */
 
   var mapLink = document.getElementById("mapLink");
   if (mapLink) {
     mapLink.href = cfg.mapUrl ||
       "https://www.google.com/maps/search/?api=1&query=" +
       encodeURIComponent((cfg.placeName || "") + ", " + (cfg.address || ""));
-  }
-
-  function gcalDate(iso) {
-    return new Date(iso).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
-  }
-  var calLink = document.getElementById("calLink");
-  if (calLink && cfg.eventStart) {
-    calLink.href = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-      "&text=" + encodeURIComponent(cfg.eventTitle || "Свадьба") +
-      "&dates=" + gcalDate(cfg.eventStart) + "/" + gcalDate(cfg.eventEnd || cfg.eventStart) +
-      "&location=" + encodeURIComponent((cfg.placeName || "") + ", " + (cfg.address || "")) +
-      "&details=" + encodeURIComponent("Сбор гостей: 16:00. Начало банкета: 17:00.");
   }
 
   /* ---------- Анкета ---------- */
