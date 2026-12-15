@@ -149,6 +149,17 @@ body.locked .content { opacity: 0; }
   text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 .names__line { display: block; }
+
+/* Заглавные буквы в именах: в Great Vibes кириллические «Н» и «А» читаются плохо,
+   поэтому набираем их изящным курсивом Cormorant. */
+.cap {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.04em;
+  letter-spacing: 0;
+  margin-right: 0.02em;
+}
 .names__amp {
   display: block;
   font-size: 0.62em;
@@ -587,7 +598,7 @@ body.locked .content { opacity: 0; }
   line-height: 1;
   white-space: nowrap;
 }
-.intro__mono span { font-size: 0.7em; margin: 0 0.06em; }
+.intro__mono .amp { font-size: 0.7em; margin: 0 0.06em; }
 .intro__date {
   margin-top: 0.35em;
   font-size: calc(var(--mono-size, 64px) * 0.24);

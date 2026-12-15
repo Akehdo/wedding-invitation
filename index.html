@@ -15,9 +15,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Marck+Script&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Marck+Script&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/bg.webp" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
 </head>
 <body class="locked">
 
@@ -29,7 +29,7 @@
   <div class="intro" id="intro" role="button" tabindex="0" aria-label="Открыть приглашение">
     <canvas class="intro__canvas"></canvas>
     <div class="intro__center">
-      <div class="intro__mono">Н <span>&amp;</span> А</div>
+      <div class="intro__mono"><span class="cap">Н</span> <span class="amp">&amp;</span> <span class="cap">А</span></div>
       <div class="intro__date">07 · 01 · 2027</div>
     </div>
     <div class="intro__hint">Нажмите, чтобы открыть</div>
@@ -40,9 +40,9 @@
 
     <header class="hero">
       <h1 class="names">
-        <span class="names__line reveal">Нермина</span>
+        <span class="names__line reveal"><span class="cap">Н</span>ермина</span>
         <span class="names__amp reveal">&amp;</span>
-        <span class="names__line reveal">Алдияр</span>
+        <span class="names__line reveal"><span class="cap">А</span>лдияр</span>
       </h1>
       <p class="subtitle reveal">Свадебное приглашение</p>
     </header>
@@ -122,7 +122,7 @@
 
     <!-- ========== АНКЕТА ========== -->
     <section class="rsvp reveal" id="rsvp">
-      <h2 class="rsvp__title">Анкета гостя</h2>
+      <h2 class="rsvp__title"><span class="cap">А</span>нкета гостя</h2>
       <p class="rsvp__lead">Пожалуйста, подтвердите своё присутствие, выбрав один из вариантов:</p>
 
       <form class="rsvp__form" id="rsvpForm" novalidate>
@@ -164,7 +164,7 @@
     </section>
 
     <footer class="footer reveal">
-      <span class="footer__names">Нермина &amp; Алдияр</span>
+      <span class="footer__names"><span class="cap">Н</span>ермина &amp; <span class="cap">А</span>лдияр</span>
       <span class="footer__date">07 · 01 · 2027</span>
     </footer>
   </main>
@@ -217,8 +217,8 @@
   </svg>
 
   <!-- ?v=… — номер версии: меняйте при правках, чтобы браузеры гостей не брали старую копию -->
-  <script src="js/config.js?v=4"></script>
-  <script src="js/intro.js?v=4"></script>
-  <script src="js/main.js?v=4"></script>
+  <script src="js/config.js?v=5"></script>
+  <script src="js/intro.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
